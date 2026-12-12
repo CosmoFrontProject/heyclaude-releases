@@ -1,23 +1,18 @@
 <p align="center"><a href="README.md">简体中文</a>　·　<b>English</b></p>
 
-<h1 align="center"><img src="images/cover-en.png" width="100%" alt="heyClaude · Code at your desk. Approve from your phone."></h1>
+<h1 align="center"><img src="images/cover-en.png" width="100%" alt="heyClaude · Claude Code on your server. Tools on your computer."></h1>
 
 <p align="center">
-  <strong><a href="https://github.com/CosmoFrontProject/heyclaude-releases/releases/latest">Download&nbsp;↗</a></strong> &middot; <a href="Guide.en.md">Guide</a> &middot; <a href="Guide.en.md#pair-your-phone">Phone</a> &middot; <a href="Highlights.en.md">Updates</a> &middot; <a href="https://github.com/CosmoFrontProject/heyclaude-desktop/blob/main/README.en.md">Source code</a>
+  <strong><a href="https://github.com/CosmoFrontProject/heyclaude-releases/releases/latest">Download&nbsp;↗</a></strong> &middot; <a href="Guide.en.md">Guide</a> &middot; <a href="#choose-a-download">Platforms</a> &middot; <a href="Highlights.en.md">Updates</a> &middot; <a href="https://github.com/CosmoFrontProject/heyclaude-desktop/blob/main/README.en.md">Source code</a>
 </p>
 
-**heyClaude** is a Claude Code desktop client for Windows and macOS. Connect to a server over SSH and choose a project on your computer. Ask Claude to edit code, run tests or read a report. When you step away, continue the conversation in your phone's browser.
+**Use Claude Code over SSH without moving your repo or reinstalling your project dependencies on the server.**
 
-## A one-line change
+Open **heyClaude** on Windows or macOS, connect to a Linux server and select your local project folder. Keep working in your usual editor. Claude can pick up your saved changes before you commit and run the tests on your computer.
 
-> Add a “Remember me” checkbox to the login form. Show me the diff before you run the tests.
+[![heyClaude edits a local project and runs the tests. The Changes panel shows the diff.](images/6-changes.png)](images/6-changes.png)
 
-Check the diff on your computer. In **Ask every time** mode, you can review a request to run `npm test` on your phone and approve or decline it. Leave your computer awake with the desktop app running.
-
-<p align="center">
-  <a href="images/6-changes.png"><img src="images/6-changes.png" width="80%" alt="The desktop chat and a one-line HTML change in the Changes panel"></a>
-  <a href="images/9-mobile-approval.png"><img src="images/9-mobile-approval.png" width="18%" alt="A phone showing a pending npm test request with Deny and Allow buttons"></a>
-</p>
+<p align="center"><sub>Claude edits the same files you have open in your editor. Click to see the diff.</sub></p>
 
 ## Choose a download
 
@@ -42,6 +37,8 @@ Open the [latest release](https://github.com/CosmoFrontProject/heyclaude-release
 | [Check a report](images/7-docs-and-diagram.png) | Compare the quarterly PDF with the spreadsheet. List mismatched figures with their page and sheet names. |
 | [Ask a quick question](images/8-btw.png) | `/btw How do I run just one test in this project?` |
 | [Check a layout](Guide.en.md#check-a-layout) | Open the local preview at phone width and check whether the navigation wraps onto a second line. |
+
+[Pair a phone](Guide.en.md#pair-your-phone) to follow progress and review commands away from your desk. Keep heyClaude running and your computer awake.
 
 ## Data and feedback
 

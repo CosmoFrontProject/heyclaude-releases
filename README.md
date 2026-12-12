@@ -1,23 +1,18 @@
 <p align="center"><b>简体中文</b>　·　<a href="README.en.md">English</a></p>
 
-<h1 align="center"><img src="images/cover-zh.png" width="100%" alt="heyClaude · 在电脑上改代码，用手机确认下一步"></h1>
+<h1 align="center"><img src="images/cover-zh.png" width="100%" alt="heyClaude · Claude Code 在服务器上运行，文件和命令在本机处理"></h1>
 
 <p align="center">
-  <strong><a href="https://github.com/CosmoFrontProject/heyclaude-releases/releases/latest">下载&nbsp;↗</a></strong> &middot; <a href="使用说明.md">图文教程</a> &middot; <a href="使用说明.md#手机访问">手机配对</a> &middot; <a href="更新说明.md">更新亮点</a> &middot; <a href="https://github.com/CosmoFrontProject/heyclaude-desktop">源代码</a>
+  <strong><a href="https://github.com/CosmoFrontProject/heyclaude-releases/releases/latest">下载&nbsp;↗</a></strong> &middot; <a href="使用说明.md">图文教程</a> &middot; <a href="#选择安装包">选择版本</a> &middot; <a href="更新说明.md">更新亮点</a> &middot; <a href="https://github.com/CosmoFrontProject/heyclaude-desktop">源代码</a>
 </p>
 
-**heyClaude** 是 Windows 和 macOS 上的 Claude Code 桌面客户端。用 SSH 连上服务器，选中电脑里的项目，就能让 Claude 改代码、跑测试、读报表。离开书桌后，用手机浏览器接着聊，不用再装一个 App。
+**用远程 Claude Code，不用搬项目，也不用在服务器上重装依赖。**
 
-## 从改一行代码开始
+在 Windows 或 Mac 上打开 **heyClaude**，通过 SSH 连上 Linux 服务器，选中本机项目文件夹。你可以继续用熟悉的编辑器写代码，随时让 Claude 接手刚保存的改动，直接在本机跑测试。
 
-> 给登录页加一个「记住我」选项，先让我看看改动，再跑测试。
+[![heyClaude 在本机项目中修改文件并运行测试，右侧显示代码差异](images/6-changes.png)](images/6-changes.png)
 
-在电脑上对照代码差异。切到「每次询问」后，如果 Claude 请求运行 `npm test`，你可以在手机上看清命令，再决定允许或拒绝。电脑需要保持唤醒，客户端也要开着。
-
-<p align="center">
-  <a href="images/6-changes.png"><img src="images/6-changes.png" width="80%" alt="桌面端对话和登录页的代码差异"></a>
-  <a href="images/9-mobile-approval.png"><img src="images/9-mobile-approval.png" width="18%" alt="手机上审核 npm test 命令"></a>
-</p>
+<p align="center"><sub>Claude 改的就是你在编辑器里打开的那份文件。点击图片查看本地改动。</sub></p>
 
 ## 选择安装包
 
@@ -42,6 +37,8 @@
 | [核对文档](images/7-docs-and-diagram.png) | 对照季度报告和 Excel，标出对不上的数字，告诉我在哪一页、哪张表。 |
 | [临时问一句](images/8-btw.png) | `/btw 这个项目用哪个命令跑单个测试？` |
 | [检查界面](使用说明.md#检查界面) | 打开本地预览，把窗口缩到手机宽度，看看导航栏有没有挤到第二行。 |
+
+离开电脑后也能[用手机查看进度和审批命令](使用说明.md#手机访问)。电脑需要保持唤醒并运行 heyClaude。
 
 ## 数据与反馈
 
