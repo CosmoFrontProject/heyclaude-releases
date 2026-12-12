@@ -3,7 +3,7 @@
 <h1 align="center"><img src="images/cover-zh.png" width="100%" alt="heyClaude · 在电脑上改代码，用手机确认下一步"></h1>
 
 <p align="center">
-  <strong><a href="https://github.com/CosmoFrontProject/heyclaude-releases/releases/latest">下载&nbsp;↗</a></strong> &middot; <a href="使用说明.md">图文教程</a> &middot; <a href="使用说明.md#手机访问">手机配对</a> &middot; <a href="更新说明.md">更新亮点</a>
+  <strong><a href="https://github.com/CosmoFrontProject/heyclaude-releases/releases/latest">下载&nbsp;↗</a></strong> &middot; <a href="使用说明.md">图文教程</a> &middot; <a href="使用说明.md#手机访问">手机配对</a> &middot; <a href="更新说明.md">更新亮点</a> &middot; <a href="https://github.com/CosmoFrontProject/heyclaude-desktop">源代码</a>
 </p>
 
 **heyClaude** 是 Windows 和 macOS 上的 Claude Code 桌面客户端。用 SSH 连上服务器，选中电脑里的项目，就能让 Claude 改代码、跑测试、读报表。离开书桌后，用手机浏览器接着聊，不用再装一个 App。
@@ -47,6 +47,6 @@
 
 文件工具和命令在你的电脑上运行。对话与工具结果会发到服务器和模型服务，可能包含代码、截图和命令输出。Shell 命令可以访问所选文件夹之外的内容。初次使用建议选「每次询问」，先用 Git 保存当前工作。[了解审批模式](使用说明.md#审批模式)
 
-这里提供安装包、教程和发布记录。提交 [公开反馈](https://github.com/CosmoFrontProject/heyclaude-releases/issues) 前，请移除密钥、主机地址、私人路径和对话内容。
+这里提供安装包、教程和发布记录。想自己编译或参与开发，可以查看 [heyClaude 源码与构建指南](https://github.com/CosmoFrontProject/heyclaude-desktop#从源码运行)。提交 [公开反馈](https://github.com/CosmoFrontProject/heyclaude-releases/issues) 前，请移除密钥、主机地址、私人路径和对话内容。
 
 [分享项目](https://github.com/CosmoFrontProject/heyclaude-releases) · [下载分享图](images/social-preview.png) · [English](README.en.md)

@@ -3,7 +3,7 @@
 <h1 align="center"><img src="images/cover-en.png" width="100%" alt="heyClaude · Code at your desk. Approve from your phone."></h1>
 
 <p align="center">
-  <strong><a href="https://github.com/CosmoFrontProject/heyclaude-releases/releases/latest">Download&nbsp;↗</a></strong> &middot; <a href="Guide.en.md">Guide</a> &middot; <a href="Guide.en.md#pair-your-phone">Phone</a> &middot; <a href="Highlights.en.md">Updates</a>
+  <strong><a href="https://github.com/CosmoFrontProject/heyclaude-releases/releases/latest">Download&nbsp;↗</a></strong> &middot; <a href="Guide.en.md">Guide</a> &middot; <a href="Guide.en.md#pair-your-phone">Phone</a> &middot; <a href="Highlights.en.md">Updates</a> &middot; <a href="https://github.com/CosmoFrontProject/heyclaude-desktop/blob/main/README.en.md">Source code</a>
 </p>
 
 **heyClaude** is a Claude Code desktop client for Windows and macOS. Connect to a server over SSH and choose a project on your computer. Ask Claude to edit code, run tests or read a report. When you step away, continue the conversation in your phone's browser.
@@ -47,6 +47,6 @@ Open the [latest release](https://github.com/CosmoFrontProject/heyclaude-release
 
 File tools and commands run on your computer. Messages and tool results go to the server and model service, and can include code, screenshots and command output. Shell commands can access files outside the chosen folder. Start with **Ask every time** (每次询问) and save a Git checkpoint. [Approval modes](Guide.en.md#choose-an-approval-mode)
 
-This repository hosts downloads, guides and release notes. [Issues are public](https://github.com/CosmoFrontProject/heyclaude-releases/issues). Remove credentials, server addresses, personal paths and private conversations before submitting feedback.
+This repository hosts downloads, guides and release notes. To build the app or contribute, see [the source repository](https://github.com/CosmoFrontProject/heyclaude-desktop/blob/main/README.en.md#run-from-source). [Issues are public](https://github.com/CosmoFrontProject/heyclaude-releases/issues). Remove credentials, server addresses, personal paths and private conversations before submitting feedback.
 
 [Share this project](https://github.com/CosmoFrontProject/heyclaude-releases/blob/main/README.en.md) · [Share image](images/social-preview.png) · [简体中文](README.md)
